@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/gpenessot/StreamlitTurbo">
+    <img src="assets/images/successor-streamlitturbo.svg" alt="Ce template a un successeur : StreamlitTurbo, la même base générée en 30 secondes (uvx copier copy gh:gpenessot/StreamlitTurbo mon-app)" width="100%" />
+  </a>
+</p>
+
 # streamlit-app-template
 
 Un framework minimaliste mais complet pour développer rapidement des applications data avec Streamlit.
